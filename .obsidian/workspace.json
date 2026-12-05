@@ -11,12 +11,14 @@
             "id": "6003967a44442b9c",
             "type": "leaf",
             "state": {
-              "type": "excel-pro-view",
+              "type": "markdown",
               "state": {
-                "file": "money-tracking.md"
+                "file": "ccsf/admin/admin.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "money-tracking"
+              "title": "admin"
             }
           }
         ]
@@ -190,8 +192,8 @@
   },
   "active": "6003967a44442b9c",
   "lastOpenFiles": [
-    "ccsf/admin/admin.md",
     "money-tracking.md",
+    "ccsf/admin/admin.md",
     "ccsf/precalc/assessments/ch5/ch5_practice.pdf",
     "ccsf/precalc/assessments/ch5/ch5_assessment.pdf",
     "ccsf/precalc/assessments/ch1/images/ch1-practice-1.png",
